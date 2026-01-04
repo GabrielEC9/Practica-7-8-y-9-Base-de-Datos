@@ -3,6 +3,7 @@ Proyecto: Bases de Datos Relacionales – Tienda en Línea
 Integrantes
 
 Gabriel Estrada Castro
+
 Carolina Arcos Martinez
 
 Descripción del dominio del problema
